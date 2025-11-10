@@ -1,0 +1,17 @@
+# API Keys and sensitive config
+config.js
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Extension build files
+*.crx
+*.xpi
+*.zip
